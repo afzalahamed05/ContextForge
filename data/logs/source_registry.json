@@ -1,0 +1,232 @@
+{
+  "mospi": [
+    {
+      "url": "https://www.mospi.gov.in/sites/default/files/Compendium_of_Datasets_and_Registries_in_India_2024.pdf",
+      "file_path": "data/raw\\Compendium_of_Datasets_and_Registries_in_India_2024.pdf",
+      "hash": "70ea9c8de9f7086a4c4cd1e69f54c2e9",
+      "timestamp": "2026-02-03 22:25:07.000399"
+    },
+    {
+      "url": "https://www.mospi.gov.in/sites/default/files/Compendium_of_Datasets_and_Registries_in_India_2023.pdf",
+      "file_path": "data/raw\\Compendium_of_Datasets_and_Registries_in_India_2023.pdf",
+      "hash": "f020598bbd84a39009bbed79299f2b71",
+      "timestamp": "2026-02-03 22:26:02.210042"
+    },
+    {
+      "url": "https://mospi.gov.in/sites/default/files/announcements/Compendium%20of%20Roles%20and%20Responsibilities%20of%20Divisions%20and%20Units%20of%20MoSPI_25032025.pdf",
+      "file_path": "data/raw\\Compendium%20of%20Roles%20and%20Responsibilities%20of%20Divisions%20and%20Units%20of%20MoSPI_25032025.pdf",
+      "hash": "9522a334862c4438db473147d3cb7323",
+      "timestamp": "2026-02-03 22:26:29.092728"
+    },
+    {
+      "url": "https://www.mospi.gov.in/uploads/rti/rti1758643849117_b02d1b87-0c39-4ef0-a73e-6697ae9eb549_ProactiveDisclosure_28062024.pdf",
+      "file_path": "data/raw\\rti1758643849117_b02d1b87-0c39-4ef0-a73e-6697ae9eb549_ProactiveDisclosure_28062024.pdf",
+      "hash": "2f060756e53e6b5610a6bf1512aa5ceb",
+      "timestamp": "2026-02-03 22:26:45.767016"
+    },
+    {
+      "url": "https://mospi.gov.in/sites/default/files/publication_reports/EnSD%20Final%20Compendium%20(1).pdf",
+      "file_path": "data/raw\\EnSD%20Final%20Compendium%20(1).pdf",
+      "hash": "0eecf6b7cdca79740d8d235987ff2c99",
+      "timestamp": "2026-02-03 22:27:23.592069"
+    },
+    {
+      "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/national_accounta.pdf",
+      "file_path": "data/raw\\national_accounta.pdf",
+      "hash": "eca3431961becd8493ef33814c83a19f",
+      "timestamp": "2026-02-03 22:27:45.437516"
+    },
+    {
+      "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/Compendium_of_Datasets_and_Registries_in_India_2024_1.pdf?download=1",
+      "file_path": "data/raw\\Compendium_of_Datasets_and_Registries_in_India_2024_1.pdf",
+      "hash": "3532d44abb62bea53e66fa41e119dc88",
+      "timestamp": "2026-02-03 22:28:22.568517"
+    }
+  ],
+  "niti_aayog": [
+    {
+      "url": "https://80f93c2b-6c56-40aa-99a0-3ef9478c207d.filesusr.com/ugd/59ccff_a0bac69ad59a4811bead49e04f278ccf.pdf",
+      "file_path": "data/raw\\59ccff_a0bac69ad59a4811bead49e04f278ccf.pdf",
+      "hash": "16d29ab8bf71fb1fbd94ef885c981eb7",
+      "timestamp": "2026-02-03 22:28:41.309486"
+    }
+  ],
+  "mohua": [
+    {
+      "url": "https://www.mohua.gov.in/upload/uploadfiles/files/Retirement%20Model%20Guidelines%20Book.pdf",
+      "file_path": "data/raw\\Retirement%20Model%20Guidelines%20Book.pdf",
+      "hash": "1106775c35e8d09b444c36296ac6f4dd",
+      "timestamp": "2026-02-03 22:28:50.507409"
+    },
+    {
+      "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20IIA-IIB(1)(1).pdf",
+      "file_path": "data/raw\\URDPFI%20Guidelines%20IIA-IIB(1)(1).pdf",
+      "hash": "bdef167eac806c975d88a18590cd8266",
+      "timestamp": "2026-02-03 22:29:10.059901"
+    },
+    {
+      "url": "https://niua.in/intranet/sites/default/files/2262.pdf",
+      "file_path": "data/raw\\2262.pdf",
+      "hash": "97c8faaaf82d7443922bb1227f22a53b",
+      "timestamp": "2026-02-03 22:31:46.156954"
+    },
+    {
+      "url": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "file_path": "data/raw\\Operational-Guidelines-of-PMAY-U-2.pdf",
+      "hash": "3a5a268863e8b7246aae23cfaf246c07",
+      "timestamp": "2026-02-03 22:32:06.341162"
+    },
+    {
+      "url": "https://scbp.niua.org/sites/all/themes/zap/knowledge/6322f77f0f35eCoE-Guidelines-2022.pdf",
+      "file_path": "data/raw\\6322f77f0f35eCoE-Guidelines-2022.pdf",
+      "hash": "6ab212a05dcfc914855d61b2633f08d6",
+      "timestamp": "2026-02-03 22:32:13.022354"
+    },
+    {
+      "url": "https://mohua.gov.in/upload/uploadfiles/files/2688HUA-ENGLISH-19-4-2023.pdf",
+      "file_path": "data/raw\\2688HUA-ENGLISH-19-4-2023.pdf",
+      "hash": "d3f4b5771df5b4029bd51ecee93e24e5",
+      "timestamp": "2026-02-03 22:33:41.815101"
+    },
+    {
+      "url": "https://arhc.mohua.gov.in/filesUpload/Final_English_ARHC_User_Guide_12Oct2020.pdf",
+      "file_path": "data/raw\\Final_English_ARHC_User_Guide_12Oct2020.pdf",
+      "hash": "d419863ef8d1533f3bd9ec97dc033f30",
+      "timestamp": "2026-02-03 22:34:09.180909"
+    },
+    {
+      "url": "https://nidhi.tourism.gov.in/uploads/gallery/1659457446.pdf",
+      "file_path": "data/raw\\1659457446.pdf",
+      "hash": "5d8cc7db7a2695d9034022ceee43e132",
+      "timestamp": "2026-02-03 22:34:13.039017"
+    }
+  ],
+  "pib": [
+    {
+      "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/WP_Democratising%20Access_V3.0_29122025A.pdf",
+      "file_path": "data/raw\\WP_Democratising%20Access_V3.0_29122025A.pdf",
+      "hash": "944b35c277dc9b416d6d34dc716c9a88",
+      "timestamp": "2026-02-03 22:34:20.762501"
+    },
+    {
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf",
+      "file_path": "data/raw\\doc2025115685601.pdf",
+      "hash": "358bbf38384a1182c58e8a092c53f911",
+      "timestamp": "2026-02-03 22:34:27.074455"
+    },
+    {
+      "url": "https://negd.gov.in/wp-content/uploads/2025/12/Press-Release_Press-Information-Bureau3-6.pdf",
+      "file_path": "data/raw\\Press-Release_Press-Information-Bureau3-6.pdf",
+      "hash": "8064904d7e85db1665fbb9904225af6e",
+      "timestamp": "2026-02-03 22:34:31.491915"
+    },
+    {
+      "url": "https://avantiscdnprodstorage.blob.core.windows.net/legalupdatedocs/50961/MoE-IT-notified-regarding-India-AI-Governance-Guidelines-do-not-allow-unrestricted-deployment-of-high-risk-AI-systems-December192025.pdf",
+      "file_path": "data/raw\\MoE-IT-notified-regarding-India-AI-Governance-Guidelines-do-not-allow-unrestricted-deployment-of-high-risk-AI-systems-December192025.pdf",
+      "hash": "58e43ccfc221327ea4688aa54460fc26",
+      "timestamp": "2026-02-03 22:34:36.301319"
+    },
+    {
+      "url": "https://cdn.digitalindiacorporation.in/wp-content/uploads/2025/11/Press-Release_Press-Information-Bureau3.pdf",
+      "file_path": "data/raw\\Press-Release_Press-Information-Bureau3.pdf",
+      "hash": "89b6c7001b373d30bf4c9d237f138684",
+      "timestamp": "2026-02-03 22:34:40.558501"
+    }
+  ],
+  "rbi_circulars": [
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/72MC010714CS.pdf",
+      "file_path": "data/raw\\72MC010714CS.pdf",
+      "hash": "7b24a0d7f200145e087ea2b72033409a",
+      "timestamp": "2026-02-03 23:52:37.464464"
+    },
+    {
+      "url": "https://www.rbi.org.in/upload/notification/pdfs/59027.pdf",
+      "file_path": "data/raw\\59027.pdf",
+      "hash": "d1c112cf39b821c99506afaa49ef65d2",
+      "timestamp": "2026-02-03 23:52:40.634725"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/05MD17E67B8A6F93462CAEA7C2E30B27C653.pdf",
+      "file_path": "data/raw\\05MD17E67B8A6F93462CAEA7C2E30B27C653.pdf",
+      "hash": "f79a2fe90aa726e3815de218e893274a",
+      "timestamp": "2026-02-03 23:52:44.645657"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Content/PDFs/English_16042021.pdf",
+      "file_path": "data/raw\\English_16042021.pdf",
+      "hash": "d6a3078cd868e64678d53c4c1d548bdf",
+      "timestamp": "2026-02-03 23:52:48.219536"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/80IRUCB010709_F.pdf",
+      "file_path": "data/raw\\80IRUCB010709_F.pdf",
+      "hash": "a43185f4389f93cbcff7399f9bb4aa67",
+      "timestamp": "2026-02-03 23:52:51.262485"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/69BC290613FC.pdf",
+      "file_path": "data/raw\\69BC290613FC.pdf",
+      "hash": "f3a97b7430dc8bd0623acf99cde6e60d",
+      "timestamp": "2026-02-03 23:53:21.803452"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/14MCEXP010713.pdf",
+      "file_path": "data/raw\\14MCEXP010713.pdf",
+      "hash": "0c906ed9afc2178559471c50f99119f7",
+      "timestamp": "2026-02-03 23:53:31.847369"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/96MAC010710FF.pdf",
+      "file_path": "data/raw\\96MAC010710FF.pdf",
+      "hash": "802c6659039834440679c35126beeaee",
+      "timestamp": "2026-02-03 23:53:34.894181"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/58MC010712F.pdf",
+      "file_path": "data/raw\\58MC010712F.pdf",
+      "hash": "83361d3ab0ae6ebe3c0ab31518073704",
+      "timestamp": "2026-02-03 23:53:38.152227"
+    },
+    {
+      "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/02MCEN01072017.pdf",
+      "file_path": "data/raw\\02MCEN01072017.pdf",
+      "hash": "e4a9ec025424c924f8030af8e2726e28",
+      "timestamp": "2026-02-03 23:53:41.132934"
+    }
+  ],
+  "dpdp_act": [
+    {
+      "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital%20Personal%20Data%20Protection%20Bill,%202023.pdf",
+      "file_path": "data/raw\\Digital%20Personal%20Data%20Protection%20Bill,%202023.pdf",
+      "hash": "175226120f6164a8bfc5588e118e65c8",
+      "timestamp": "2026-02-03 23:56:07.412507"
+    },
+    {
+      "url": "https://www.dpo-india.com/Resources/privacy_laws_in_India/Draft-Digital-Personal-Data-Protection-Rules,2025(English).pdf",
+      "file_path": "data/raw\\Draft-Digital-Personal-Data-Protection-Rules,2025(English).pdf",
+      "hash": "738e9ca1c136684c8bcfd2eedf7dfa2f",
+      "timestamp": "2026-02-03 23:56:12.003627"
+    }
+  ],
+  "multilingual_compliance": [
+    {
+      "url": "https://avantiscdnprodstorage.blob.core.windows.net/legalupdatedocs/41091/Master-Direction-on-Counterfeit-Notes-2025-Detection-Reporting-and-Monitoring-APR012025.pdf",
+      "file_path": "data/raw\\Master-Direction-on-Counterfeit-Notes-2025-Detection-Reporting-and-Monitoring-APR012025.pdf",
+      "hash": "0e29012d2c24a5aca5ca3f34b7a36d36",
+      "timestamp": "2026-02-03 23:56:16.313707"
+    },
+    {
+      "url": "https://www.fidcindia.org.in/wp-content/uploads/2025/01/RBI-CICs-MASTER-DIRECTIONS-06-01-25.pdf",
+      "file_path": "data/raw\\RBI-CICs-MASTER-DIRECTIONS-06-01-25.pdf",
+      "hash": "b587e8d902b11fced057eaee74daf210",
+      "timestamp": "2026-02-03 23:56:20.334672"
+    },
+    {
+      "url": "https://www.mod.gov.in/dod/sites/default/files/DPM-2025-VOLUME-I-Hindi.pdf",
+      "file_path": "data/raw\\DPM-2025-VOLUME-I-Hindi.pdf",
+      "hash": "c89296f7c1c859f782d3f58d69b214e1",
+      "timestamp": "2026-02-03 23:56:26.901481"
+    }
+  ]
+}

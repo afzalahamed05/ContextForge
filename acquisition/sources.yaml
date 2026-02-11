@@ -1,0 +1,89 @@
+sources:
+  - name: mospi
+    type: static_links
+    base_url: https://www.mospi.gov.in
+    pdf_links:
+      - https://www.mospi.gov.in/sites/default/files/Compendium_of_Datasets_and_Registries_in_India_2024.pdf
+      - https://www.mospi.gov.in/sites/default/files/Compendium_of_Datasets_and_Registries_in_India_2023.pdf
+      - https://mospi.gov.in/sites/default/files/announcements/Compendium%20of%20Roles%20and%20Responsibilities%20of%20Divisions%20and%20Units%20of%20MoSPI_25032025.pdf
+      - https://www.mospi.gov.in/uploads/rti/rti1758643849117_b02d1b87-0c39-4ef0-a73e-6697ae9eb549_ProactiveDisclosure_28062024.pdf
+      - https://mospi.gov.in/sites/default/files/publication_reports/EnSD%20Final%20Compendium%20(1).pdf
+      - https://www.mospi.gov.in/sites/default/files/publication_reports/national_accounta.pdf
+      - "https://www.researchgate.net/publication/397179648_Compendium_of_India's_Input-Output_tables_2011-12_to_2021-22"
+      - https://www.mospi.gov.in/sites/default/files/publication_reports/Compendium_of_Datasets_and_Registries_in_India_2024_1.pdf?download=1
+
+  - name: niti_aayog
+    type: page_scrape
+    listing_page: https://www.niti.gov.in/publications/policy-and-research/policy-paper
+    pdf_links:
+      - https://www.niti.gov.in/sites/default/files/2023-01/Transforming-ITIs.pdf
+      - https://www.niti.gov.in/sites/default/files/2023-01/Transition-to-Accrual-Accounting.pdf
+      - https://www.niti.gov.in/sites/default/files/2019-01/Strategy_for_New_India_0.pdf
+      - https://www.niti.gov.in/sites/default/files/2019-01/Strategy_for_New_India_Presentation.pdf
+      - https://www.niti.gov.in/sites/default/files/2023-01/Annual-Report-2022-23.pdf
+      - https://www.niti.gov.in/sites/default/files/2023-01/Changes-in-Labour-Force-and-Employment.pdf
+      - https://80f93c2b-6c56-40aa-99a0-3ef9478c207d.filesusr.com/ugd/59ccff_a0bac69ad59a4811bead49e04f278ccf.pdf
+# ---------------- RBI Circulars ----------------
+  - name: rbi_circulars
+    type: static_links
+    base_url: https://www.rbi.org.in
+    pdf_links:
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/72MC010714CS.pdf
+      - https://www.rbi.org.in/upload/notification/pdfs/59027.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/05MD17E67B8A6F93462CAEA7C2E30B27C653.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Content/PDFs/English_16042021.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/80IRUCB010709_F.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/69BC290613FC.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/14MCEXP010713.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/96MAC010710FF.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/58MC010712F.pdf
+      - https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/02MCEN01072017.pdf
+  - name: data_gov
+    type: api
+    api_endpoint: https://api.data.gov.in/resource
+    additional_links:
+      - https://data.gov.in/
+      - https://data.gov.in/catalog
+      - https://services.india.gov.in/service/detail/browse-and-download-datasets-from-open-government-data-platform-ogd-india
+      - https://data.gov.in/apidoc
+
+  - name: mohua
+    type: static_links
+    base_url: https://mohua.gov.in/
+    pdf_links:
+      - https://www.mohua.gov.in/upload/uploadfiles/files/Retirement%20Model%20Guidelines%20Book.pdf
+      - https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20IIA-IIB(1)(1).pdf
+      - https://niua.in/intranet/sites/default/files/2262.pdf
+      - https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf
+      - https://www.civilaviation.gov.in/sites/default/files/migration/moca_000939_0.pdf
+      - https://scbp.niua.org/sites/all/themes/zap/knowledge/6322f77f0f35eCoE-Guidelines-2022.pdf
+      - https://mohua.gov.in/upload/uploadfiles/files/2688HUA-ENGLISH-19-4-2023.pdf
+      - https://arhc.mohua.gov.in/filesUpload/Final_English_ARHC_User_Guide_12Oct2020.pdf
+      - https://nidhi.tourism.gov.in/uploads/gallery/1659457446.pdf
+
+  - name: pib
+    type: page_scrape
+    listing_page: https://pib.gov.in/PressReleases.aspx
+    pdf_links:
+      - https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf
+      - https://negd.gov.in/wp-content/uploads/2025/12/Press-Release_Press-Information-Bureau3-6.pdf
+      - https://psa.gov.in/CMS/web/sites/default/files/publication/WP_Democratising%20Access_V3.0_29122025A.pdf
+      - https://avantiscdnprodstorage.blob.core.windows.net/legalupdatedocs/50961/MoE-IT-notified-regarding-India-AI-Governance-Guidelines-do-not-allow-unrestricted-deployment-of-high-risk-AI-systems-December192025.pdf
+      - https://cdn.digitalindiacorporation.in/wp-content/uploads/2025/11/Press-Release_Press-Information-Bureau3.pdf
+
+   # ---------------- DPDP Privacy Regulation ----------------
+  - name: dpdp_act
+    type: static_links
+    base_url: https://www.meity.gov.in
+    pdf_links:
+      - https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf
+      - https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital%20Personal%20Data%20Protection%20Bill,%202023.pdf
+      - https://www.dpo-india.com/Resources/privacy_laws_in_India/Draft-Digital-Personal-Data-Protection-Rules,2025(English).pdf
+
+    # ---------------- Multilingual Compliance ----------------
+  - name: multilingual_compliance
+    type: static_links
+    pdf_links:
+      - https://avantiscdnprodstorage.blob.core.windows.net/legalupdatedocs/41091/Master-Direction-on-Counterfeit-Notes-2025-Detection-Reporting-and-Monitoring-APR012025.pdf
+      - https://www.fidcindia.org.in/wp-content/uploads/2025/01/RBI-CICs-MASTER-DIRECTIONS-06-01-25.pdf
+      - https://www.mod.gov.in/dod/sites/default/files/DPM-2025-VOLUME-I-Hindi.pdf
